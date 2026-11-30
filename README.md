@@ -1,12 +1,12 @@
-# Statistical reporting practices, *p* value reproducibility, and data sharing in 350 sport and exercise science studies
+# Statistical reporting practices, *p*-value recomputation, and data sharing in 350 sport and exercise science studies
 
 Research compendium for a retrospective audit of statistical reporting practices in 350 original
 research articles sampled from 10 quartile 1 applied sport and exercise science journals.
 
-The study has three pre-registered aims — describing reporting practices for the main effect of
+The study has three preregistered aims — describing reporting practices for the main effect of
 interest, assessing *p*-value reproducibility where sufficient information was reported, and
-quantifying raw-data sharing — plus an exploratory, non-pre-registered whole-corpus analysis using
-the *Metacheck* R package.
+quantifying raw-data sharing — plus an exploratory, non-preregistered whole-corpus analysis using
+the *metacheck* R package.
 
 Preregistration, and supplementary materials: <https://osf.io/3juyq/>
 
@@ -39,7 +39,7 @@ reporting_practices/
 │   ├── disagreements2.xlsx                  # Data extracted independently by two raters
 │   └── disagreements3.xlsx                  # Data extracted independently by three raters
 │
-├── files/                    # Cached Metacheck outputs for the automated analysis (Part 2)
+├── files/                    # Cached metacheck outputs for the automated analysis (Part 2)
 │   ├── cached_corpus_info.csv      # Number of articles successfully converted to XML
 │   ├── cached_stat_p_exact.csv     # All p-values detected in results sections
 │   ├── cached_stat_effect_size.csv # Effect-size reporting and coherence verdicts per test
@@ -49,7 +49,7 @@ reporting_practices/
 └── LICENSE
 ```
 
-## A note on the cached Metacheck outputs
+## A note on the cached metacheck outputs
 
 The automated analysis was run over GROBID-converted XML of the 348 articles that could be
 converted. That intermediate object is **not** included here, because it contains the full parsed

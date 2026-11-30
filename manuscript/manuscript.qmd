@@ -245,7 +245,7 @@ As described in the Introduction, we retrospectively applied *metacheck* [versio
 
 # Software
 
-All analyses were conducted in *R* \[version `r paste(R.version$major, R.version$minor, sep = ".")`; @R-studio\] using a suite of packages. Data were imported using *readr* [@R-readr] and *readxl* [@R-readxl], while data wrangling and transformation were performed with *dplyr* [@R-dplyr], *tidyr* [@R-tidyr], *stringr* [@R-stringr], *scales* [@R-scales] and *tibble* [@R-tibble]. The *here* package [@R-here] was used to manage file paths. Statistical results reported in the literature were screened using *statcheck* [@R-statcheck] and *metacheck* [@metacheck]. Tables were generated with *flextable* [@R-flextable], and *knitr* [@R-knitr] supported the integration of analyses into the report. The manuscript was written in *quarto* [@quarto].
+All analyses were conducted in *R* version `r paste(R.version$major, R.version$minor, sep = ".")` [@R-studio] using a suite of packages. Data were imported using *readr* and *readxl*, while data wrangling and transformation were performed with *dplyr*, *tidyr*, *stringr*, *scales* and *tibble*. The *here* package was used to manage file paths. Statistical results reported in the literature were screened using *statcheck* [@R-statcheck] and *metacheck* [@metacheck]. Tables were generated with *flextable* [@R-flextable], and *knitr* supported the integration of analyses into the report. The manuscript was written in *quarto* [@quarto].
 
 # Results
 
